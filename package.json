@@ -1,0 +1,9 @@
+{
+  "name": "booking-race-demo",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "demo": "node src/demo.js" },
+  "dependencies": { "redis": "^5.0.0" }
+}
